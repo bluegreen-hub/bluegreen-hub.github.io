@@ -1,0 +1,15 @@
+[
+  {
+    "file": "example.md",
+    "title": "나의 첫 번째 블로그 포스트",
+    "date": "2026-05-08",
+    "tags": [
+      "GitHub Pages",
+      "Static Blog",
+      "Web"
+    ],
+    "category": "Development",
+    "description": "GitHub Pages와 Vanilla JS를 이용해 구축한 정적 블로그의 첫 글입니다.",
+    "excerpt": "이곳은 와 순수 HTML, CSS, JavaScript(Vanilla JS)를 이용해 만들어진 정적 블로그입니다. 복잡한 정적 사이트 생성기(SSG)나 프레임워크 없이, 가볍고 빠르게 동작하도록 설계되었습니다. - : 클라이언트 사이드에서 마크다운을 렌더링합니다. - : 사용자 환경에 맞춘 다크/라이트 모드를 지원합니다. - : 글래스모피즘(Glassmor..."
+  }
+]
