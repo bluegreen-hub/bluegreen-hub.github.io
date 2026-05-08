@@ -1,5 +1,20 @@
 [
   {
+    "file": "instagram-influencer-analysis.md",
+    "title": "📱 [카드뉴스] 인스타그램 인플루언서 분석: 영향력의 진짜 비밀은?",
+    "date": "2026-05-08",
+    "tags": [
+      "데이터분석",
+      "인스타그램",
+      "Tableau",
+      "EDA",
+      "카드뉴스"
+    ],
+    "category": "프로젝트",
+    "description": "인스타그램 인플루언서 데이터를 분석하여 영향력을 결정하는 핵심 요인들을 카드뉴스 형태로 알기 쉽게 요약했습니다.",
+    "excerpt": "<style>   .card-container {     display: grid;     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));     gap: 20px;     margin: 40px 0;   }   .news-card {     border: 1px solid      border-..."
+  },
+  {
     "file": "example.md",
     "title": "나의 첫 번째 블로그 포스트",
     "date": "2026-05-08",
