@@ -6,8 +6,8 @@ const postMetaEl = document.getElementById('post-meta');
 
 const GITHUB_USERNAME = 'bluegreen-hub'; // GitHub Username
 const REPO_NAME = `${GITHUB_USERNAME}.github.io`;
-const REPO_ID = 'YOUR_REPO_ID'; // 사용자 입력 필요
-const CATEGORY_ID = 'YOUR_CATEGORY_ID'; // 사용자 입력 필요
+const REPO_ID = 'R_kgDOSXY-EQ'; // 사용자 입력 필요
+const CATEGORY_ID = 'DIC_kwDOSXY-Ec4C8jn0'; // 사용자 입력 필요
 
 const loadPost = async () => {
   if (!fileParam) {
